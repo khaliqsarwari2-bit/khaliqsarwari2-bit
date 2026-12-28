@@ -92,7 +92,7 @@ I enjoy combining software engineering with AI to develop intelligent applicatio
 ### 🛠️ Development Tools & Environment
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,ubuntu,vscode,androidstudio,postman" />
+  <img src="https://skillicons.dev/icons?i=git,github,linux,ubuntu,vscode,androidstudio" />
 </p>
 
 - Git & GitHub
