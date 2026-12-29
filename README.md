@@ -174,6 +174,15 @@ I'm interested in connecting with developers, AI enthusiasts, researchers, and p
 <p>
   <a href="https://github.com/khaliqsarwari2-bit">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    </a>
+  <a href="https://www.linkedin.com/in/abdol-khaliq-sarwari-0110443b3">
+    <img src="https://img.shields.io/badge/Linkedin-181717?style=for-the-badge&logo=linkedin&logoColor=black" />
+  </a>
+  <a href="https://www.instagram.com/khaliq_sarwari_0li">
+    <img src="https://img.shields.io/badge/Instagram-181717?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://email.com/khaliq.sarwari2@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-181717?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
